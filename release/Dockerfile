@@ -3,7 +3,7 @@
 # Pinned by digest for reproducibility and security (Scorecard requirement).
 # This is a manifest list digest, so it works with --platform for multi-arch builds.
 # Update periodically: docker pull ubuntu:24.04 && docker inspect --format='{{index .RepoDigests 0}}' ubuntu:24.04
-FROM --platform=$TARGETPLATFORM ubuntu@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db
+FROM --platform=$TARGETPLATFORM ubuntu@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
 RUN apt-get update && apt-get install -y wget && rm -rf /var/lib/apt/lists/*
 
