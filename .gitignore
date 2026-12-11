@@ -55,6 +55,7 @@ config.yaml
 
 *.db*
 main
+examples/ws-subscribe-to-new-headers/ws-subscribe-to-new-headers
 docker-compose.dev.yml
 cover.go
 cover.out
