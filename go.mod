@@ -8,8 +8,8 @@ require (
 	github.com/centrifugal/centrifuge-go v0.13.0
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc
 	github.com/dchest/uniuri v1.2.0
-	github.com/gin-contrib/cors v1.7.12
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-contrib/cors v1.7.13
+	github.com/gin-gonic/gin v1.13.0
 	github.com/golang-migrate/migrate/v4 v4.20.1
 	github.com/jmoiron/sqlx v1.4.0
 	github.com/kinbiko/jsonassert v1.2.0
